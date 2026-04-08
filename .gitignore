@@ -1,6 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-```
+Nothing should be ignored since only a Rust source file (.rs) was added without any build artifacts, dependencies, or temporary files.
